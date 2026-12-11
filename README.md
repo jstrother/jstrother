@@ -1,11 +1,3 @@
-## Hey! What's up? How's it going?
+## Science Fiction Author
 
-- I need to update my profile pic one day...
-
-- Pronouns: He/Him/His
-
-- Fun fact: I'm having a love affair with soccer, and my wife is ok with that.
-
-<!--
-I wonder if you are reading my source code and can see this comment. Drop me line and say "HeLLo!!1!"
--->
+I'm in the process of working on a sprawling multi-generational saga that explores themes of betrayal and redemption, honor and dishonor, hatred and forgiveness. I'll be using this space as the hosting for my author site, so keep your eyes here for further news and updates!
